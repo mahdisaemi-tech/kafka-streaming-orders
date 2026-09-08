@@ -1,0 +1,21 @@
+[project]
+name = "kafka-intro"
+requires-python = ">=3.10,<3.15"
+version = "0.1.0"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ruff>=0.7",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kafka_intro"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
